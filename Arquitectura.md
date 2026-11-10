@@ -38,6 +38,5 @@ Navegador ──► Frontend React (Vercel)
 ## Decisiones importantes
 
 - **El precio lo calcula el servidor.** El carrito vive en el navegador, pero el total (subtotal, recargo de personalización y envío) se pide a `POST /api/v1/carrito/cotizacion`. Así nadie puede cambiar precios desde el navegador.
-- **Todo en español:** tablas, columnas, rutas de la API, clases y archivos.
 - **Errores con un formato común** (`ErrorApi`) manejados en `ManejadorGlobalExcepciones`.
 - **Eventos internos:** cuando un pedido se paga (`PedidoPagadoEvento`) o se repone stock (`StockRepuestoEvento`), un oyente manda los correos por Brevo.
