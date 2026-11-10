@@ -38,6 +38,3 @@
 
 3. El sitio queda en `http://localhost:5173`.
 
-## Base creada antes de la traducción al español
-
-Si tenés una base vieja (con tablas en inglés), corré una sola vez y en orden los scripts de `backend/migraciones/`. Las bases nuevas no los necesitan. Ver [[Base de datos|Base-de-datos]].
